@@ -1,16 +1,19 @@
-# React + Vite
+# Admin Dashboard v5
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, fully responsive React admin dashboard built with reusable components and React hooks. Version 5 includes enhanced UI, theme switching, and charts integration.
 
-Currently, two official plugins are available:
+## Features
+- React v18+
+- Responsive layout for desktop and mobile
+- Reusable components (buttons, cards, tables, charts)
+- Theme switcher (light/dark mode)
+- Dashboard charts using Chart.js
+- Version 5 enhancements
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Screenshots
+![Dashboard Screenshot](./Dashboard-panel.webp)
 
-## React Compiler
-
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation
+1. Clone the repo:
+   ```bash
+   git clone https://github.com/farhad-dev84/admin-dashboard-v5.git
